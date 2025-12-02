@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Syntaxe Wear — E‑commerce</title>
+
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="assets/css/global.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+    <header class="header container">
+      <!-- Checkbox hack para menu mobile (sem JS) -->
+      <input id="nav-toggle" class="nav-toggle" type="checkbox" aria-hidden="true" aria-controls="main-nav" />
+
+      <div class="logo">
+        <!-- Substitua pelo seu logo real quando disponível -->
+        <a href="/" aria-label="Ir para início">
+          <img src="assets/img/logo-placeholder.svg" alt="Syntaxe Wear — logo" width="140" />
+        </a>
+      </div>
+
+      <label for="nav-toggle" class="nav-toggle-btn" aria-hidden="false" aria-label="Abrir menu" aria-controls="main-nav" aria-expanded="false">
+        <!-- Ícone hamburguer simples (apenas texto aqui, pode ser trocado por SVG) -->
+        <span class="visually-hidden">Abrir menu</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        </svg>
+      </label>
+
+      <nav id="main-nav" class="nav" role="navigation" aria-label="Menu principal">
+        <ul>
+          <li><a href="#novidades">Novidades</a></li>
+          <li><a href="#feminino">Feminino</a></li>
+          <li><a href="#masculino">Masculino</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+        </ul>
+      </nav>
+
+      <div class="icons">
+        <button class="icon-btn" aria-label="Pesquisar">
+          🔍
+        </button>
+        <a class="icon-btn" href="#login" aria-label="Entrar / Minha conta">👤</a>
+        <a class="icon-btn" href="#cart" aria-label="Carrinho">🛒</a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="hero__inner container">
+          <div class="hero__media">
+            <img src="assets/img/banners/hero-banner.svg" alt="Promoção — coleção nova" />
+            <div class="hero__overlay" aria-hidden="true"></div>
+          </div>
+
+          <div class="hero__content">
+            <h1 class="hero__title">Nova Coleção — Minimalismo urbano</h1>
+            <p class="hero__subtitle">Peças pensadas para o movimento do dia a dia — conforto, corte moderno e materiais sustentáveis.</p>
+
+            <div class="hero__ctas">
+              <a class="btn btn--primary" href="#feminino">Comprar Feminino</a>
+              <a class="btn btn--secondary" href="#novidades">Ver Novidades</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="produtos" class="products container">
+        <header class="products__header">
+          <h2>Produtos em destaque</h2>
+          <p>Peças selecionadas da nova coleção — escolha seu estilo.</p>
+        </header>
+
+        <div class="products__grid">
+          <article class="card product-card">
+            <img src="assets/img/products/product-1.svg" alt="Produto 1 — visual" />
+            <div class="product-card__info">
+              <div>
+                <strong>Produto 1</strong>
+                <div class="muted">R$ 149,90</div>
+              </div>
+              <a class="btn btn--primary" href="#">Adicionar</a>
+            </div>
+          </article>
+
+          <article class="card product-card">
+            <img src="assets/img/products/product-2.svg" alt="Produto 2 — visual" />
+            <div class="product-card__info">
+              <div>
+                <strong>Produto 2</strong>
+                <div class="muted">R$ 199,90</div>
+              </div>
+              <a class="btn btn--primary" href="#">Adicionar</a>
+            </div>
+          </article>
+
+          <article class="card product-card">
+            <img src="assets/img/products/product-3.svg" alt="Produto 3 — visual" />
+            <div class="product-card__info">
+              <div>
+                <strong>Produto 3</strong>
+                <div class="muted">R$ 89,90</div>
+              </div>
+              <a class="btn btn--primary" href="#">Adicionar</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <small>© Syntaxe Wear</small>
+    </footer>
+
+    <!-- Arquivo JS (placeholder) -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

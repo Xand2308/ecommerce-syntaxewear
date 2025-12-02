@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="100%" height="100%" fill="#eef8ff" />
+  <rect x="90" y="70" width="620" height="560" rx="16" fill="#fff" stroke="#e6f0ff" />
+  <g font-family="Inter, Arial, Helvetica, sans-serif" fill="#113355">
+    <text x="130" y="300" font-size="36" font-weight="700">Produto 2</text>
+    <text x="130" y="360" font-size="18" fill="#5b7a8f">R$ 199,90 — Corte mais ajustado</text>
+  </g>
+</svg>

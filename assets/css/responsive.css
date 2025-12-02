@@ -1,0 +1,32 @@
+/* assets/css/responsive.css */
+/* Regras de responsividade e breakpoints */
+
+@media (min-width: 768px){
+  .container{padding:0 2rem}
+}
+
+@media (min-width: 1024px){
+  header h1{font-size:1.5rem}
+}
+
+/* Header responsivo */
+@media (max-width: 767px){
+  .header{align-items:center;padding:.75rem 1rem}
+  .nav{display:none;width:100%;}
+  .nav ul{flex-direction:column;gap:0}
+  .nav a{display:block;padding:.75rem 0;border-top:1px solid rgba(0,0,0,0.04)}
+
+  .nav-toggle-btn{display:inline-flex;align-items:center;gap:.5rem}
+
+  /* quando o checkbox estiver marcado abre o menu */
+  .nav-toggle:checked ~ .nav{display:block;background:linear-gradient(180deg,#fff,#fff5f5);position:absolute;left:0;right:0;top:72px;padding:1rem;z-index:30}
+
+  /* empurra o conteúdo principal quando o menu está aberto (pode ser ajustado) */
+  .nav-toggle:checked ~ .nav + .icons{transform:translateY(8px)}
+}
+
+@media (min-width: 768px){
+  /* menu sempre visível em tamanhos médios e grandes */
+  .nav{display:block !important}
+  .nav-toggle-btn{display:none}
+}
